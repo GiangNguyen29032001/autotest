@@ -183,7 +183,6 @@ public class baivebuoi2_bai1 {
             driver.quit();
         }
     }
-
     // Ham kiem tra Locator
     public static void checkLocator(
             WebDriver driver,
