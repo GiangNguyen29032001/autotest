@@ -34,9 +34,5 @@ git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/SauceDemoAutomation.git
 git push -u origin main
 ```
-Tạo repository rỗng trên GitHub trước khi chạy `git remote add origin` và thay `YOUR_USERNAME`.
 
-## Lưu ý
-- Không phải mọi test đều đã được chạy thực tế trong môi trường này. Hãy chạy và điều chỉnh locator/expected theo phiên bản SauceDemo tại thời điểm nộp bài.
-- Mỗi test tạo một phiên Chrome riêng; không chạy song song trong bản mẫu này.
-- Test case sort kiểm tra thứ tự, không phải tìm kiếm theo từ khóa.
+
