@@ -1,4 +1,4 @@
-# SauceDemo Automation - Java Selenium TestNG
+# Sauce Automation - Java Selenium TestNG
 
 Bài cuối khóa kiểm thử tự động trang https://www.saucedemo.com/.
 
